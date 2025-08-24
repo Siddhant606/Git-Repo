@@ -9,3 +9,5 @@ function displayInfo() {
 function displayLocation() {
     console.log("Location: " + place);
 }
+
+console.log("Welcome to the Node.js demo!");
