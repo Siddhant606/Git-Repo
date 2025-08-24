@@ -5,3 +5,7 @@ function displayInfo() {
     console.log("Name: " + name);
     console.log("Age: " + age);
 }
+
+function displayLocation() {
+    console.log("Location: " + place);
+}
